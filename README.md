@@ -93,6 +93,7 @@ The application detects objects and displays their names, confidence scores, and
 <img width="721" height="703" alt="image" src="https://github.com/user-attachments/assets/052dfd2c-3b0b-4881-b191-efd1b4ede7bc" />
 <img width="676" height="472" alt="image" src="https://github.com/user-attachments/assets/719d6b62-bc07-4f7b-8180-6dd9c401595a" />
 <img width="830" height="32" alt="image" src="https://github.com/user-attachments/assets/9538d438-8f26-4a49-b8aa-5aaa55dca296" />
+<img width="462" height="81" alt="image" src="https://github.com/user-attachments/assets/4d6ee919-730b-42e6-a7e7-07d3516d8e70" />
 
 
 ## 9. Conclusion

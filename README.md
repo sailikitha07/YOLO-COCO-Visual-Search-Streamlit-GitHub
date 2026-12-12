@@ -88,8 +88,11 @@ The application can run using CPU. NVIDIA GPU acceleration can also be configure
 ## 7. Results
 The application detects objects and displays their names, confidence scores, and bounding boxes.
 
-## 8. Screenshots
+## 8. Output and Terminal Screenshots
 <img width="787" height="1005" alt="image" src="https://github.com/user-attachments/assets/8c93dad5-53b6-44c9-8f0e-386edfe574e7" />
+<img width="721" height="703" alt="image" src="https://github.com/user-attachments/assets/052dfd2c-3b0b-4881-b191-efd1b4ede7bc" />
+<img width="676" height="472" alt="image" src="https://github.com/user-attachments/assets/719d6b62-bc07-4f7b-8180-6dd9c401595a" />
+<img width="830" height="32" alt="image" src="https://github.com/user-attachments/assets/9538d438-8f26-4a49-b8aa-5aaa55dca296" />
 
 
 ## 9. Conclusion
